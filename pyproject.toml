@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jarvis-assistant"
+version = "1.0.0"
+description = "Owner-locked personal AI assistant for Desktop & Android, powered by independent local neural models (no external LLM APIs)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+desktop = [
+    "sounddevice>=0.4.6",
+    "vosk>=0.3.45",
+    "pyttsx3>=2.90",
+    "pynput>=1.7.6",
+    "pyautogui>=0.9.54",
+    "Pillow>=10.0.0",
+    "playwright>=1.40.0",
+    "pypdf>=4.0.0",
+    "fastapi>=0.110.0",
+    "uvicorn>=0.29.0",
+]
+whisper = [
+    "faster-whisper>=1.0.0",
+    "sounddevice>=0.4.6",
+]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[project.scripts]
+jarvis = "main:main"

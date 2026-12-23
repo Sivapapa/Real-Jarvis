@@ -1,0 +1,755 @@
+{
+  "version": "2.0",
+  "description": "JARVIS expanded 36-intent dataset including Indian-English phrasing across all 13 capability domains.",
+  "intents": [
+    {
+      "name": "open_app",
+      "description": "Open a desktop application",
+      "examples": [
+        "open chrome",
+        "launch google chrome",
+        "start visual studio code",
+        "open vs code",
+        "launch spotify",
+        "open calculator",
+        "start notepad",
+        "open textedit",
+        "launch terminal",
+        "open powershell",
+        "start slack",
+        "open discord",
+        "open settings",
+        "fire up firefox",
+        "can you open excel",
+        "kindly open vs code",
+        "do one thing open chrome",
+        "jarvis please launch calculator",
+        "open task manager",
+        "open activity monitor"
+      ]
+    },
+    {
+      "name": "open_url",
+      "description": "Open a website URL in browser",
+      "examples": [
+        "open youtube.com",
+        "go to github.com",
+        "visit openai.com",
+        "navigate to reddit.com",
+        "open https://google.com",
+        "open gmail",
+        "take me to wikipedia",
+        "open my inbox",
+        "launch hacker news",
+        "open linkedin.com",
+        "open localhost:3000",
+        "open notion.so",
+        "kindly open mail.google.com",
+        "open figma.com",
+        "go to stackoverflow.com",
+        "open netflix",
+        "go to gmail",
+        "open mail.google.com",
+        "open youtube website",
+        "visit wikipedia.org",
+        "navigate to github.com",
+        "open website reddit.com",
+        "launch linkedin"
+      ]
+    },
+    {
+      "name": "web_search",
+      "description": "Search the internet using browser",
+      "examples": [
+        "search for python tutorials",
+        "google weather in mumbai",
+        "look up best mechanical keyboards",
+        "search the web for docker compose",
+        "google javascript promises",
+        "search online for flight status",
+        "look up sourdough bread recipe",
+        "search for coffee shops near me",
+        "google today news in india",
+        "search for react hooks",
+        "find information about rust async",
+        "google latest tech news"
+      ]
+    },
+    {
+      "name": "research_topic",
+      "description": "Research a topic online with multi-source summary",
+      "examples": [
+        "research quantum computing",
+        "research electric vehicles in india",
+        "investigate fastapi vs django",
+        "deep research on neural networks",
+        "find latest information on chandrayaan",
+        "research best laptops under 60000 rupees",
+        "do research on renewable energy",
+        "verify facts about solar panels",
+        "tell me everything about transformers from internet",
+        "research machine learning roadmap",
+        "check latest updates on python 3.13",
+        "research startup funding india"
+      ]
+    },
+    {
+      "name": "summarize_url",
+      "description": "Fetch and summarize a website or article URL",
+      "examples": [
+        "summarize https://example.com",
+        "summarize this webpage https://en.wikipedia.org/wiki/Python",
+        "give summary of https://news.ycombinator.com",
+        "read and summarize article https://example.org/post",
+        "summarise this link https://example.com",
+        "tldr of https://docs.python.org",
+        "extract key points from https://example.com/news",
+        "summarize website github.com",
+        "summarize webpage https://example.com/blog",
+        "summarize article https://example.com/news",
+        "tldr website https://example.com",
+        "read summary of https://example.com/page",
+        "give short summary of url https://example.com"
+      ]
+    },
+    {
+      "name": "compare_topics",
+      "description": "Compare two products, technologies, or topics",
+      "examples": [
+        "compare python vs javascript",
+        "compare macbook vs windows laptop",
+        "compare android vs ios",
+        "what is the difference between sql and nosql",
+        "compare docker vs kubernetes",
+        "compare react and vue",
+        "compare flask versus fastapi",
+        "which is better laptop a vs laptop b",
+        "compare java vs python",
+        "compare iphone vs android",
+        "compare linux vs windows",
+        "compare mysql vs postgres",
+        "compare django vs fastapi",
+        "difference between tcp and udp"
+      ]
+    },
+    {
+      "name": "download_file",
+      "description": "Download a permitted file from a URL",
+      "examples": [
+        "download https://example.com/report.pdf",
+        "download file from https://example.com/data.csv",
+        "save file https://example.com/archive.zip",
+        "fetch file from url https://example.com/sample.txt",
+        "download this document https://example.com/doc.md",
+        "kindly download https://example.com/file.json",
+        "download file https://example.com/a.pdf",
+        "download pdf from https://example.com/doc.pdf",
+        "download archive https://example.com/pack.zip",
+        "save url to downloads https://example.com/pic.png",
+        "fetch and download https://example.com/data.json",
+        "download csv https://example.com/table.csv"
+      ]
+    },
+    {
+      "name": "monitor_topic",
+      "description": "Monitor or check watched topics for updates",
+      "examples": [
+        "monitor topic artificial intelligence",
+        "watch updates for python releases",
+        "track topic space news",
+        "show my monitored topics",
+        "list watched topics",
+        "stop monitoring old topic",
+        "keep an eye on stock market updates",
+        "alert me on cricket updates",
+        "monitor topic cricket",
+        "watch topic stock market",
+        "track updates for android",
+        "monitor python news",
+        "show watched topics",
+        "list my topic monitors"
+      ]
+    },
+    {
+      "name": "youtube_search",
+      "description": "Search videos on YouTube",
+      "examples": [
+        "search youtube for lofi beats",
+        "play jazz music on youtube",
+        "find blender tutorials on youtube",
+        "youtube search python course",
+        "look up guitar lessons on youtube",
+        "play relaxing rain sounds on youtube",
+        "youtube tutorials for photoshop",
+        "show me videos about linux"
+      ]
+    },
+    {
+      "name": "browser_task",
+      "description": "Automate a webpage action via Playwright",
+      "examples": [
+        "browse and extract text from https://example.com",
+        "automate browser open https://example.com",
+        "capture webpage screenshot of https://example.com",
+        "scrape headings from https://example.com",
+        "inspect webpage https://example.com",
+        "open headless browser to https://example.com",
+        "automate browser https://example.com",
+        "extract webpage text https://example.com",
+        "scrape page https://example.com",
+        "screenshot webpage https://example.com",
+        "browser inspect https://example.com"
+      ]
+    },
+    {
+      "name": "create_file",
+      "description": "Create a new local file",
+      "examples": [
+        "create a file called todo.txt",
+        "make a new file named notes.md",
+        "create file report.txt",
+        "save a file named summary.md with hello world",
+        "write a file called draft.txt saying meeting at five",
+        "generate a file called test.py",
+        "write hello into hello.txt",
+        "create a blank file called data.csv"
+      ]
+    },
+    {
+      "name": "read_file",
+      "description": "Read a local text file",
+      "examples": [
+        "read file todo.txt",
+        "show me what is inside notes.md",
+        "open and read report.txt",
+        "display contents of config.json",
+        "cat readme.md",
+        "what does draft.txt say",
+        "read the last file",
+        "preview file script.py"
+      ]
+    },
+    {
+      "name": "read_document",
+      "description": "Read and summarize PDF, Word (.docx), Excel (.xlsx), or CSV documents",
+      "examples": [
+        "read pdf report.pdf",
+        "summarize document proposal.docx",
+        "extract text from notes.docx",
+        "read excel sheet budget.xlsx",
+        "analyze spreadsheet sales.xlsx",
+        "summarize file report.pdf",
+        "read word document contract.docx",
+        "inspect xlsx file inventory.xlsx",
+        "summarize large document guide.md",
+        "read docx file proposal.docx",
+        "summarize pdf file report.pdf",
+        "read xlsx file budget.xlsx",
+        "open word doc notes.docx",
+        "extract text from report.pdf",
+        "analyze excel budget.xlsx"
+      ]
+    },
+    {
+      "name": "organize_downloads",
+      "description": "Organize downloads folder into categories",
+      "examples": [
+        "organize my downloads",
+        "clean up downloads folder",
+        "sort downloads into folders",
+        "tidy up downloads directory",
+        "group files in downloads",
+        "arrange my downloads folder",
+        "sort my downloads",
+        "organize downloads folder",
+        "clean downloads directory",
+        "group downloaded files",
+        "tidy downloads folder"
+      ]
+    },
+    {
+      "name": "convert_file",
+      "description": "Convert between supported file formats (csv, json, md, html, txt)",
+      "examples": [
+        "convert data.csv to json",
+        "convert report.md to html",
+        "convert items.json to csv",
+        "change notes.txt to json",
+        "export data.csv as json",
+        "transform readme.md to html",
+        "convert report.csv to json",
+        "convert notes.md to html",
+        "convert data.json to csv",
+        "export file.csv as json",
+        "turn doc.txt into json"
+      ]
+    },
+    {
+      "name": "list_files",
+      "description": "List files in a directory",
+      "examples": [
+        "list files",
+        "show files in downloads",
+        "what files are on my desktop",
+        "list directory contents",
+        "show me documents folder",
+        "ls desktop",
+        "dir downloads",
+        "browse folder downloads",
+        "check what is in projects"
+      ]
+    },
+    {
+      "name": "find_files",
+      "description": "Find files by name or natural language query",
+      "examples": [
+        "find file invoice",
+        "search for pdf files",
+        "locate my resume",
+        "where is budget.xlsx",
+        "find all python files",
+        "search files named report",
+        "where did i save presentation",
+        "locate config json",
+        "search downloads for zip"
+      ]
+    },
+    {
+      "name": "delete_file",
+      "description": "Delete a file (always confirms)",
+      "examples": [
+        "delete file old.txt",
+        "remove temp.log",
+        "erase draft.md",
+        "trash notes_backup.txt",
+        "delete todo.txt",
+        "remove the file test.py",
+        "get rid of duplicate.png",
+        "delete hello.txt"
+      ]
+    },
+    {
+      "name": "open_folder",
+      "description": "Open a folder in the file manager",
+      "examples": [
+        "open downloads folder",
+        "show desktop folder",
+        "open my documents",
+        "go to pictures folder",
+        "open home directory",
+        "open project folder",
+        "reveal downloads"
+      ]
+    },
+    {
+      "name": "scaffold_project",
+      "description": "Scaffold a new code project (Python, web, FastAPI, Android)",
+      "examples": [
+        "build a python app called tracker",
+        "create a website project called portfolio",
+        "scaffold fastapi project called backend",
+        "create android app called myjarvis",
+        "generate new python project demo",
+        "start coding project called helper",
+        "create python project called helper",
+        "scaffold web project called landing",
+        "build fastapi app called api",
+        "create android project called companion",
+        "generate new app called toolkit"
+      ]
+    },
+    {
+      "name": "run_tests",
+      "description": "Run build or test suite for a project (confirms)",
+      "examples": [
+        "run tests",
+        "run pytest",
+        "execute unit tests",
+        "build and test project",
+        "check tests in project",
+        "run python unittest",
+        "test the codebase",
+        "run all unit tests",
+        "execute test suite",
+        "run python tests",
+        "test my project",
+        "run build and tests"
+      ]
+    },
+    {
+      "name": "git_action",
+      "description": "Inspect or manage Git/GitHub repositories",
+      "examples": [
+        "git status",
+        "check git status",
+        "show git log",
+        "git diff",
+        "check github repository status",
+        "recent git commits",
+        "show repo branches",
+        "show git status",
+        "check git log",
+        "view git diff",
+        "list git branches",
+        "inspect repo status",
+        "show latest commits"
+      ]
+    },
+    {
+      "name": "debug_error",
+      "description": "Analyze a traceback or coding error locally",
+      "examples": [
+        "debug this error ModuleNotFoundError",
+        "help fix SyntaxError in python",
+        "explain KeyError exception",
+        "troubleshoot TypeError none type",
+        "why am i getting FileNotFoundError",
+        "debug PermissionError",
+        "debug KeyError in python",
+        "help fix TypeError",
+        "explain IndexError exception",
+        "troubleshoot AttributeError",
+        "debug IndentationError",
+        "fix ZeroDivisionError"
+      ]
+    },
+    {
+      "name": "type_text",
+      "description": "Type dictated text at active cursor",
+      "examples": [
+        "type hello world",
+        "type out thanks for the update",
+        "dictate i will be there in ten minutes",
+        "write the text dear team please review",
+        "enter text good morning everyone",
+        "dictate let us schedule a call"
+      ]
+    },
+    {
+      "name": "press_hotkey",
+      "description": "Press a keyboard shortcut",
+      "examples": [
+        "press copy",
+        "press paste",
+        "hit undo",
+        "press ctrl s",
+        "save the document",
+        "select all",
+        "press enter",
+        "close this window",
+        "switch window",
+        "new tab",
+        "refresh page"
+      ]
+    },
+    {
+      "name": "set_volume",
+      "description": "Adjust or mute audio volume",
+      "examples": [
+        "set volume to 50",
+        "turn volume up",
+        "increase volume",
+        "volume down",
+        "lower the volume",
+        "mute audio",
+        "unmute volume",
+        "silence computer",
+        "volume max"
+      ]
+    },
+    {
+      "name": "take_screenshot",
+      "description": "Take a screenshot",
+      "examples": [
+        "take a screenshot",
+        "capture my screen",
+        "screenshot the desktop",
+        "snap the screen",
+        "save a screenshot",
+        "screen grab please"
+      ]
+    },
+    {
+      "name": "clipboard_action",
+      "description": "Read or copy clipboard text",
+      "examples": [
+        "what is in my clipboard",
+        "read clipboard",
+        "copy hello to clipboard",
+        "show clipboard text",
+        "clear clipboard",
+        "get copied text"
+      ]
+    },
+    {
+      "name": "system_info",
+      "description": "Check OS, CPU, and disk status",
+      "examples": [
+        "show system info",
+        "check battery level",
+        "how much disk space is left",
+        "system status",
+        "check cpu usage",
+        "show computer specs",
+        "troubleshoot computer status"
+      ]
+    },
+    {
+      "name": "run_shell",
+      "description": "Execute a shell/terminal command (confirms)",
+      "examples": [
+        "run command ls -la",
+        "execute git status",
+        "run terminal command python --version",
+        "shell echo hello",
+        "run pip list",
+        "execute whoami",
+        "terminal command date",
+        "execute command df -h",
+        "run bash command uname -a"
+      ]
+    },
+    {
+      "name": "calculate",
+      "description": "Safely evaluate math expressions",
+      "examples": [
+        "calculate 25 times 4",
+        "what is 150 plus 375",
+        "compute 1024 divided by 8",
+        "math 12 * 12",
+        "how much is 20 percent of 500",
+        "solve 45 - 19",
+        "square root of 144",
+        "what is 25 times 8",
+        "calculate 100 plus 250",
+        "multiply 9 by 7",
+        "divide 81 by 9",
+        "add 15 and 27",
+        "subtract 12 from 50",
+        "what is 15 percent of 200",
+        "compute 64 * 4",
+        "calculate 200 / 5",
+        "what is 19 plus 31",
+        "calculate 78 - 14",
+        "evaluate 10 + 20 * 3"
+      ]
+    },
+    {
+      "name": "set_timer",
+      "description": "Set an alarm, timer, or reminder",
+      "examples": [
+        "set a timer for 5 minutes",
+        "timer 10 seconds",
+        "remind me in 2 minutes",
+        "set alarm in 3 minutes",
+        "start a pomodoro timer for 25 minutes",
+        "remind me in 1 hour to drink water"
+      ]
+    },
+    {
+      "name": "manage_tasks",
+      "description": "Add, list, or complete tasks & projects",
+      "examples": [
+        "add task finish jarvis android app",
+        "new task review pull request",
+        "show my tasks",
+        "list open tasks",
+        "complete task finish android app",
+        "mark task done review pull request",
+        "what are my pending tasks",
+        "add task write documentation",
+        "create task test voice lock",
+        "list my pending tasks",
+        "show open tasks",
+        "complete task write documentation",
+        "mark task done test voice lock"
+      ]
+    },
+    {
+      "name": "manage_goals",
+      "description": "Track personal goals and progress",
+      "examples": [
+        "add goal learn rust 30 percent",
+        "update goal build jarvis to 80 percent",
+        "show my goals",
+        "list goals and progress",
+        "track goal exercise daily",
+        "add goal finish jarvis 50 percent",
+        "update goal workout to 70 percent",
+        "show my goal progress",
+        "list all goals",
+        "track goal read books 25 percent"
+      ]
+    },
+    {
+      "name": "manage_schedule",
+      "description": "Remember events, meetings, schedules, and important dates",
+      "examples": [
+        "add event team standup tomorrow 10am",
+        "schedule meeting with raj on friday",
+        "remember important date mom birthday on 15 march",
+        "show my schedule",
+        "what are my upcoming events",
+        "list important dates",
+        "add event dentist tomorrow",
+        "schedule call with mom on sunday",
+        "remember birthday on 20 july",
+        "show upcoming schedule",
+        "list my events and dates"
+      ]
+    },
+    {
+      "name": "daily_report",
+      "description": "Prepare a personal progress summary report",
+      "examples": [
+        "prepare daily report",
+        "give me my daily summary",
+        "show progress report",
+        "morning briefing",
+        "status report for today",
+        "summarize my tasks and goals",
+        "give me morning briefing",
+        "daily summary report",
+        "prepare my status report",
+        "show today briefing",
+        "summarize my progress today"
+      ]
+    },
+    {
+      "name": "manage_notes",
+      "description": "Save, list, or clear quick notes",
+      "examples": [
+        "take a note buy milk",
+        "save a note call alex tomorrow",
+        "jot down dentist appointment",
+        "show my notes",
+        "list all notes",
+        "clear my notes"
+      ]
+    },
+    {
+      "name": "remember_fact",
+      "description": "Store personal info or facts into long-term memory",
+      "examples": [
+        "remember that my favorite color is blue",
+        "remember my laptop password hint is sky",
+        "save to memory i live in bengaluru",
+        "keep in mind my manager is priya",
+        "remember that i prefer dark mode",
+        "memorize my project deadline is friday",
+        "remember that i drink tea",
+        "remember my bike number is mh12",
+        "save to memory my team meets mondays",
+        "keep in mind i prefer python",
+        "memorize my office is in pune"
+      ]
+    },
+    {
+      "name": "recall_memory",
+      "description": "Recall facts from long-term memory",
+      "examples": [
+        "what do you remember about me",
+        "recall my favorite color",
+        "where do i live",
+        "who is my manager",
+        "search memory for deadline",
+        "what did i tell you earlier",
+        "check your memory about priya",
+        "what do you remember about my office",
+        "recall my bike number",
+        "search memory for tea",
+        "what did i save about mondays",
+        "recall my preferences"
+      ]
+    },
+    {
+      "name": "voice_lock_control",
+      "description": "Check or manage owner-only voice lock status",
+      "examples": [
+        "voice lock status",
+        "is owner voice lock enabled",
+        "who is your owner",
+        "enroll my voice",
+        "check voiceprint status",
+        "lock voice to owner",
+        "check owner voice lock",
+        "is my voice enrolled",
+        "voice id status",
+        "enroll owner voice",
+        "who can control jarvis"
+      ]
+    },
+    {
+      "name": "get_time",
+      "description": "Tell current time and date",
+      "examples": [
+        "what time is it",
+        "current time please",
+        "what is today's date",
+        "what day is it",
+        "date today",
+        "time now",
+        "check the clock"
+      ]
+    },
+    {
+      "name": "power_control",
+      "description": "Lock, sleep, restart, or shut down (always confirms)",
+      "examples": [
+        "lock my screen",
+        "put computer to sleep",
+        "restart my laptop",
+        "reboot the pc",
+        "shut down computer",
+        "power off",
+        "sign out"
+      ]
+    },
+    {
+      "name": "teach_command",
+      "description": "Teach JARVIS a custom command shortcut",
+      "examples": [
+        "teach when i say check mail do open gmail",
+        "learn a new command",
+        "remember command start work means open vs code",
+        "add custom command",
+        "teach when i say open work do open vs code",
+        "remember command mail time means open gmail",
+        "teach phrase check inbox do open gmail",
+        "learn new voice shortcut"
+      ]
+    },
+    {
+      "name": "greeting_help",
+      "description": "Greet or list JARVIS capabilities",
+      "examples": [
+        "hello",
+        "hi jarvis",
+        "hey jarvis",
+        "good morning",
+        "what can you do",
+        "help",
+        "who are you",
+        "show commands",
+        "thank you",
+        "namaste jarvis"
+      ]
+    },
+    {
+      "name": "stop_cancel",
+      "description": "Stop immediately or abort active task",
+      "examples": [
+        "stop",
+        "cancel",
+        "abort",
+        "never mind",
+        "stop everything",
+        "halt",
+        "freeze",
+        "stop listening",
+        "emergency stop",
+        "abort task"
+      ]
+    }
+  ]
+}
